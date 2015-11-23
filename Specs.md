@@ -2,4 +2,8 @@
 
 Specifications are a description of what each component is amtempted to be, and how Arcanix should work.
 
-## Elements
+## Components
+
+### Unit
+
+### Player Controller
