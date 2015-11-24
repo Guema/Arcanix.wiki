@@ -1,8 +1,10 @@
 # Specifications
 
-Specifications are a description of what each component is amtempted to be, and how Arcanix should work.
+Specifications are a description of what Arcanix is supposed to do. This specifications can evolve at any moment, and nothing is never final
 
 # Components
+
+This category is a description of each of the components and what should they do.
 
 ## Unit
 
