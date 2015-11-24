@@ -14,7 +14,7 @@ The Unit is :
 * A identifier system, with strings, factions, and team system
 * A system of ressource list, who can manage ressources like Health points, but also mana and bullets or anything you want.
 * A moving system, with methods to move in different ways and a system of speed and movement type, framerate robust.
-* It is Network robust, and auto manage authority.
+* It is Network robust, and auto deal with authority.
 
 The Unit **IS NOT** :
 
@@ -23,3 +23,18 @@ The Unit **IS NOT** :
 * A Camera Controller system
 
 ## Player Controller
+
+**Player Controller require Unit.**
+
+This is an important component who should be placed on player controlled unit only. It allow player to interract with unit with specific bindings/methods function.
+
+The Player Controller is :
+
+* A UnityEvent list, where each method to call correspond to an axis
+* An enhanced input system allowing to obtain continues signials/on event signals or analog signials
+* It is Network robust, and auto deal with authority.
+
+The Player Controller **IS NOT** :
+
+* A Camera Controller system, Camera should use it, but controller should not use camera
+* An IA Controller system. IA has is own controller
