@@ -1,6 +1,10 @@
 # Specifications
 
-Specifications are a description of what Arcanix is supposed to do. This specifications can evolve at any moment, and nothing is never final
+/!\ Hi, i'm french, so, my english is very approximative, scuse my in advance /!\
+
+Specifications are a description of what Arcanix is supposed to do. This specifications can evolve at any moment, and nothing is set in stone.
+
+The purpose of Arcanix is to provide different generalistic gameplay components allowing anyone to create games with unity without any code. Arcanix do not attempt to replace a coder, then very specicific elements of gameplay will have to be coded anyway.
 
 # Components
 
@@ -17,6 +21,7 @@ The Unit is :
 * A system of ressource list, who can manage ressources like Health points, but also mana and bullets or anything you want.
 * It is Network robust, and auto deal with authority.
 * A dataHolder component for all Interactive objects in the game.
+* A SelectionBase component
 
 The Unit **IS NOT** :
 
@@ -29,11 +34,16 @@ The UnitExtension is :
 
 * An abstract, non-instanciable class
 * Any Unit-Dependant script's base class
+* An hightly heritable class. Designed in this way
+* A required base class to any Unit dependant other classes.
 
 The UnitExtension **IS NOT** :
 
+* Designed to be instanciated.
 
 ## Controller
+
+
 
 ## Player Controller
 
