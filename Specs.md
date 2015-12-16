@@ -15,14 +15,25 @@ The Unit is :
 
 * A identifier system, with strings, factions, and team system
 * A system of ressource list, who can manage ressources like Health points, but also mana and bullets or anything you want.
-* A moving system, with methods to move in different ways and a system of speed and movement type, framerate robust.
 * It is Network robust, and auto deal with authority.
+* A dataHolder component for all Interactive objects in the game.
 
 The Unit **IS NOT** :
 
-* Interracting with player input
+* Interracting with any player input
 * A Player Controller system
 * A Camera Controller system
+
+## UnitExtension
+The UnitExtension is :
+
+* An abstract, non-instanciable class
+* Any Unit-Dependant script's base class
+
+The UnitExtension **IS NOT** :
+
+
+## Controller
 
 ## Player Controller
 
