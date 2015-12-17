@@ -42,9 +42,13 @@ The UnitExtension **IS NOT** :
 * Designed to be instanciated.
 
 ## _Controller_
-_Heritates from UnitExtention_
+
+_Derives from UnitExtention_
+
 ## Player Controller
+
 _Derives from Controller_
+
 **Player Controller require Unit.**
 
 This is an important component who should be placed on player controlled unit only. It allow player to interract with unit with specific bindings/methods function.
